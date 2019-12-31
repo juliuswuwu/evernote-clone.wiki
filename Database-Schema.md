@@ -3,6 +3,7 @@
 | ----- | ----- | ----- |
 | id | Integer | not null, primary key |
 | email | String | not null, indexed, unique |
+| name | String | |
 | password_digest | String | not null |
 | session_token | String | not null, indexed, unique |
 | created_at | Datetime | not null |

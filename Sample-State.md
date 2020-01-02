@@ -11,7 +11,7 @@
                 note: [],
                 tags: []
             }
-             2:{
+            2:{
                 id: 2,
                 username: "",
                 email: "",
@@ -19,7 +19,7 @@
                 notes: [],
                 tags: []
             }
-             3:{
+            3:{
                 id: 3,
                 username: "",
                 email: "",

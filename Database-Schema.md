@@ -33,6 +33,7 @@
 | **Column Name** | **Data Type** | **Details** |
 | ----- | ----- | ----- |
 | id | Integer | not null, primary key |
+| title | String | not null, indexed |
 | user_id | Integer | not null, indexed, foreign key |
 | created_at | Datetime | not null |
 | updated_at | Datetime | not null |

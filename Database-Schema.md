@@ -37,12 +37,3 @@
 | user_id | Integer | not null, indexed, foreign key |
 | created_at | Datetime | not null |
 | updated_at | Datetime | not null |
-
-## tagged notes
-| **Column Name** | **Data Type** | **Details** |
-| ----- | ----- | ----- |
-| id | Integer | not null, primary key |
-| note_id | Integer | not null, indexed, foreign key |
-| tag_id | Integer | not null, indexed, foreign key |
-| created_at | Datetime | not null |
-| updated_at | Datetime | not null |

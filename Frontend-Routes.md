@@ -23,6 +23,6 @@ The following routs, defined in App, will render components in the NavBar
    * NoteShow
 * /tags
    *TagIndex
-* /tags/:tagName
+* /tags/:tagTitle
    * NoteIndex
    * NoteShow

@@ -15,7 +15,7 @@
 * POST /api/notebooks/ : **Creates a notebook**
 * PATCH /api/notebooks/:id : **Edit a notebook**
 * DELETE /api/notebooks/:id : **Delete a notebook**
-##tags
+### tags
 * GET /api/tags : **Retrieves all tags that belong to the current user**
 * GET /api/tags/:id : **Retrieves all notes belongs to the tag**
 * POST /api/tags/ : **Creates a tag**

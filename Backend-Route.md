@@ -21,3 +21,6 @@
 * POST /api/tags/ : **Creates a tag**
 * PATCH /api/tags/:id : **Edit a tag**
 * DELETE /api/tags/:id : **Delete a tag**
+## tag notes
+* POST /api/tag_notes : **Adds a tag to a note**
+* DELETE /api/tag_notes : **Removes a tag from a note**

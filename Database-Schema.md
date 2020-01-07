@@ -9,7 +9,7 @@
 | `created_at` | Datetime | not null |
 | `updated_at` | Datetime | not null |
 
-## notes
+## `notes`
 | **Column Name** | **Data Type** | **Details** |
 | ----- | ----- | ----- |
 | `id` | Integer | not null, primary key |
@@ -29,7 +29,7 @@
 | `created_at` | Datetime | not null |
 | `updated_at` | Datetime | not null |
 
-## tags
+## `tags`
 | **Column Name** | **Data Type** | **Details** |
 | ----- | ----- | ----- |
 | `id` | Integer | not null, primary key |

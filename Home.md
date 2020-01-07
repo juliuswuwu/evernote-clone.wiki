@@ -1,5 +1,5 @@
 # NeverNote Design Documents
-### [placeholder-link](https://google.com)
+### [placeholder-link](https://evernote.com)
 * [Backend Route](https://github.com/juliuswuwu/evernote-clone/wiki/Backend-Route)
 * [Database Schema](https://github.com/juliuswuwu/evernote-clone/wiki/Database-Schema)
 * [Frontend Routes](https://github.com/juliuswuwu/evernote-clone/wiki/Frontend-Routes)

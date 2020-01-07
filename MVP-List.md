@@ -1,6 +1,6 @@
-#### 1. Hosting on Heroku
+#### 1. Hosting on Heroku 
   * User can access to the web via a URL link. 
-#### 2. User Authentication and Demo Login
+#### 2. User Authentication and Demo Login (2 days)
   * User can signup, login, and logout.
   * User can use a demo login to login to the site.
   * User must login to use the features of the site.
